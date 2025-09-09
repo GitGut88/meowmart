@@ -1,0 +1,13 @@
+Инструкция: как загрузить сайт-визитку на GitHub Pages
+
+1. Зарегистрируйтесь на GitHub: https://github.com
+2. Создайте новый публичный репозиторий (например, vizitka).
+3. Загрузите файл index.html в репозиторий (через кнопку Upload files).
+4. Перейдите в Settings → Pages.
+5. В разделе "Build and deployment" выберите:
+   - Source: Deploy from a branch
+   - Branch: main / (root)
+6. Сохраните настройки.
+7. Через 1–2 минуты сайт станет доступен по адресу:
+   https://ВАШ-логин.github.io/vizitka/
+8. (Опционально) Привяжите домен .info (см. инструкцию в dns_setup.txt).
